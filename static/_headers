@@ -17,6 +17,11 @@
   ! Cross-Origin-Resource-Policy
   Cross-Origin-Resource-Policy: cross-origin
 
+/bimi.svg
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+  Content-Type: image/svg+xml
+
 /.well-known/security.txt
   Content-Type: text/plain; charset=utf-8
 
